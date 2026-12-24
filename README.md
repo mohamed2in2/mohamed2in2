@@ -13,7 +13,7 @@
   - **[`ringwake`](https://github.com/mohamed2in2/ringwake)** — 3D atmospheric flight & territory-claiming game with custom GLSL aurora/bloom/water shaders, 10 procedurally articulated bird species, 5 campaign chapters, and 4-player LAN Party modes (*Four Seasons*, *Beak-47*, *Crown*).
   - **[`definitely-a-zoo`](https://github.com/mohamed2in2/definitely-a-zoo)** — 1–8 player co-op 3D physics management comedy with Jolt Physics, native `C#/.NET` offline speech recognition, and 16-language localization.
 - 🔐 **Production EdTech & Media Security (Private Production Repos):**
-  - **Code-Up (`code-up.tech`):** Arabic-first Egyptian EdTech platform serving **1,000+ active students** (Next.js, TypeScript, Django, PostgreSQL, Prisma, Docker, Nginx, VdoCipher/Bunny DRM).
+  - **Code-Up (`code-up.tech`):** Arabic-first Egyptian EdTech platform serving **1,000+ active students** and generating **120,000 EGP gross revenue in its first 3 months** (Next.js, TypeScript, Django, PostgreSQL, Prisma, Docker, Nginx, VdoCipher/Bunny DRM).
   - **Ultra-SemiDRM & Spatial Grid Shield:** Applied-cryptography video protection uniting tile-based spatial scrambling, AES-256-GCM encrypted HLS, real-time browser **WebGL2 GPU shader decryption**, and forensic watermarking.
 - 🛠️ **Desktop Systems & Automation:** **[`always-on-top-tray`](https://github.com/mohamed2in2/always-on-top-tray)** (native C#/.NET Win32 system tray panel), MediaPipe hand-gesture controllers, Playwright workflow engines, and **[`alasaly-learning-portal`](https://github.com/mohamed2in2/alasaly-learning-portal)**.
 
